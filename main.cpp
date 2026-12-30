@@ -1,15 +1,17 @@
 #include <iostream>
 
 namespace first{
-    int x=1;
+    std::string name="Budi";
+    int kelas=10;
 }
 namespace second{
-    int x=2;
+    std::string name="Budi";
+    int kelas=12;
 }
+
 
 int main(){
-    int x=5;
-    using namespace first;
-    std::cout<<x<<std::endl;
+    std::cout<<first::name <<" kelas "<<first::kelas<<std::endl;
+    std::cout<<second::name <<" kelas "<<second::kelas<<std::endl;
 }
-
+    
